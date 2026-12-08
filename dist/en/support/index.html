@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="MetroSign Lab user guide, FAQs, vector SVG/PDF export tips, and custom font instructions.">
+  <title>Support · MetroSign Lab</title>
+  <link rel="alternate" hreflang="zh-Hans" href="../../support/">
+  <link rel="alternate" hreflang="en" href="../support/">
+  <link rel="icon" href="../../assets/app-icon.png">
+  <link rel="stylesheet" href="../../assets/styles.css?v=1">
+</head>
+<body class="inner-page">
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="stage header-layout">
+      <a class="brand" href="../"><img src="../../assets/app-icon.png" width="32" height="32" alt="">MetroSign Lab</a>
+      <nav aria-label="Primary navigation">
+        <a href="../">Home</a>
+        <a href="../privacy/">Privacy</a>
+        <a href="../support/" aria-current="page">Support</a>
+        <a href="../contact/">Contact</a>
+      </nav>
+      <a class="language" href="../../support/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a>
+    </div>
+  </header>
+
+  <main id="content" class="wrap" tabindex="-1">
+    <article class="reading">
+      <header class="page-heading">
+        <h1>Help &amp; Support</h1>
+        <p class="intro">Everything you need to know about Studio &amp; Cities workflows, scope inheritance, blueprint metrics, custom fonts, and print exports.</p>
+      </header>
+      <div class="paper">
+        <section>
+          <h2>System Requirements</h2>
+          <p>MetroSign Lab is a native SwiftUI app requiring <strong>iOS 17.0 or newer</strong>. All editing, rendering, and exporting work completely offline on your device.</p>
+        </section>
+
+        <section>
+          <h2>Studio &amp; Cities Workflows</h2>
+          <p><strong>Studio</strong> is your active workbench for creating signs from blank canvases or templates and browsing designs across projects. <strong>Cities</strong> organizes each city's brand style, lines, stations, transfers, and System Showcase. Both views share the same SwiftData model.</p>
+          <h3>Three-Level Scope Inheritance</h3>
+          <ul>
+            <li><strong>City Standard</strong>: Defines network-wide typography, plate color, badge shapes, and arrows.</li>
+            <li><strong>Line Standard</strong>: Overrides band placement or layout conventions for a specific route.</li>
+            <li><strong>Station Custom</strong>: Lets you tailor an individual interchange station without altering the shared standard.</li>
+          </ul>
+        </section>
+
+        <section id="export-faq">
+          <h2>Exports &amp; Custom Fonts</h2>
+          <ul>
+            <li><strong>3× PNG</strong>: Crisp raster exports ready for portfolios and social sharing.</li>
+            <li><strong>Vector SVG</strong>: Uses real millimetre units and editable text nodes. For identical typography in desktop apps like Illustrator or Figma, make sure the same fonts are installed on your computer.</li>
+            <li><strong>Multi-page PDF</strong>: Automatically paginates your city's VI manual as your sign and palette inventory grows.</li>
+            <li><strong>Local Font Library</strong>: Import TTF or OTF fonts directly from Files. Please retain the appropriate licenses for any fonts you import.</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>Blueprint Mode &amp; Legibility Metrics</h2>
+          <p>Toggle Blueprint mode in the Sign Editor to verify physical dimensions, safe margins, and readability:</p>
+          <ul>
+            <li><strong>Contrast Ratio</strong>: Calculated according to <a href="https://www.w3.org/TR/WCAG22/#dfn-contrast-ratio">WCAG 2.2</a> between the primary ink and plate background.</li>
+            <li><strong>Viewing Distance</strong>: Estimated using the <code>1:100</code> cap-height rule commonly applied in transit wayfinding.</li>
+          </ul>
+        </section>
+
+        <section id="monetization">
+          <h2>Pricing &amp; Plans</h2>
+          <div class="placeholder-note">
+            <strong>Placeholder:</strong> Full details on pricing, available plans, purchase restoration, and billing FAQs will be published here prior to App Store launch.
+          </div>
+        </section>
+
+        <section id="troubleshooting">
+          <h2>Troubleshooting</h2>
+          <ul>
+            <li><strong>Demo Cities</strong>: You can restore the built-in Shinhai Metro and Cloudport Transit sample projects anytime from Settings.</li>
+            <li><strong>SVG Font Substitution</strong>: If exported SVG text falls back to a default font on desktop, install the matching font family used in your MetroSign Lab project.</li>
+          </ul>
+          <p>Need further assistance? Visit the <a href="../contact/">Contact</a> page to email us directly.</p>
+        </section>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="transit-bar" aria-hidden="true">
+      <span style="background:#0077c8"></span>
+      <span style="background:#e03c31"></span>
+      <span style="background:#009a44"></span>
+      <span style="background:#6f43a6"></span>
+      <span style="background:#f2b705"></span>
+    </div>
+    <div class="stage footer-layout">
+      <span class="footer-brand">MetroSign Lab</span>
+      <nav aria-label="Footer navigation">
+        <a href="../">Home</a>
+        <a href="../privacy/">Privacy</a>
+        <a href="../support/" aria-current="page">Support</a>
+        <a href="../contact/">Contact</a>
+      </nav>
+      <small class="footer-meta">Native iOS · SwiftUI &amp; SwiftData</small>
+    </div>
+  </footer>
+</body>
+</html>

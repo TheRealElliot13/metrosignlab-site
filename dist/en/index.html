@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="MetroSign Lab is a native iOS workbench for designing cohesive bilingual metro signage systems with blueprint metrics and print-ready vector export.">
+  <title>MetroSign Lab · Bilingual Metro Signage Studio</title>
+  <link rel="alternate" hreflang="zh-Hans" href="../">
+  <link rel="alternate" hreflang="en" href="./">
+  <link rel="icon" href="../assets/app-icon.png">
+  <link rel="stylesheet" href="../assets/styles.css?v=1">
+  <script defer src="../assets/sign-preview.js?v=1"></script>
+</head>
+<body class="home-page">
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="stage header-layout">
+      <a class="brand" href="./"><img src="../assets/app-icon.png" width="32" height="32" alt="">MetroSign Lab</a>
+      <nav aria-label="Primary navigation">
+        <a href="./" aria-current="page">Home</a>
+        <a href="./privacy/">Privacy</a>
+        <a href="./support/">Support</a>
+        <a href="./contact/">Contact</a>
+      </nav>
+      <a class="language" href="../" lang="zh-Hans" hreflang="zh-Hans">简体中文</a>
+    </div>
+  </header>
+
+  <main id="content" tabindex="-1">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="stage hero-grid">
+        <div class="hero-top">
+          <div>
+            <div class="hero-identity">
+              <img class="hero-icon" src="../assets/app-icon.png" width="72" height="72" alt="MetroSign Lab app icon">
+              <div class="hero-wordmark">
+                <h1 id="hero-title">MetroSign Lab</h1>
+                <p class="hero-tagline">Design cohesive bilingual metro signage for your fictional city</p>
+              </div>
+            </div>
+            <p class="hero-lead">A native SwiftUI studio for iOS 17 and newer. Organize cities, lines, and stations in one local library, compose signs on a live canvas, and export print-ready SVG, PDF, and 3× PNG artwork.</p>
+          </div>
+          <div class="hero-actions">
+            <span class="status-pill"><span class="status-dot" aria-hidden="true"></span>Coming soon on the App Store</span>
+            <a class="button" href="#systems">Explore Systems</a>
+          </div>
+        </div>
+
+        <div class="workbench-stage" data-sign-workbench>
+          <div class="workbench-controls">
+            <div class="control-group" role="group" aria-label="Switch built-in design system">
+              <button type="button" class="seg-btn" data-set-system="kanto" aria-pressed="true">
+                <span class="swatch-dot kanto" aria-hidden="true"></span>Kanto Enamel
+              </button>
+              <button type="button" class="seg-btn" data-set-system="noir" aria-pressed="false">
+                <span class="swatch-dot noir" aria-hidden="true"></span>Noir Grid
+              </button>
+              <button type="button" class="seg-btn" data-set-system="harbour" aria-pressed="false">
+                <span class="swatch-dot harbour" aria-hidden="true"></span>Harbour Navy
+              </button>
+            </div>
+            <div class="control-group" role="group" aria-label="Switch canvas mode">
+              <button type="button" class="seg-btn" data-set-mode="lightbox" aria-pressed="true">Lightbox</button>
+              <button type="button" class="seg-btn" data-set-mode="blueprint" aria-pressed="false">Blueprint</button>
+            </div>
+          </div>
+
+          <div class="sign-viewport" data-viewport data-mode="lightbox">
+            <div class="sign-viewport-meta">
+              <span class="mono">LIVE SIGN SPECIMEN · DEMO DATA</span>
+              <div class="viewport-badges">
+                <span class="metric-chip pass" data-metric-contrast>WCAG 2.2 · 16.8:1 AAA</span>
+                <span class="metric-chip" data-metric-distance>1:100 · 12.0 m</span>
+                <span class="metric-chip" data-metric-size>1800 × 450 mm</span>
+              </div>
+            </div>
+            <div class="sign-mount" data-sign-mount></div>
+          </div>
+
+          <div class="workbench-footer">
+            <div class="station-switcher" role="group" aria-label="Preview station">
+              <span class="station-label">Live station:</span>
+              <button type="button" class="station-chip" data-set-station="mirrorBay" aria-pressed="true">08 Mirror Bay Park</button>
+              <button type="button" class="station-chip" data-set-station="tidalBridge" aria-pressed="false">07 Tidal Bridge</button>
+              <button type="button" class="station-chip" data-set-station="cloudwalk" aria-pressed="false">M2-04 Cloudwalk</button>
+            </div>
+            <p class="system-summary" data-system-summary>Kanto Enamel · Warm enamel plate, rounded station badge, bottom line band, and blue/yellow coding.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="chapter" id="systems" aria-labelledby="systems-title">
+      <div class="stage">
+        <div class="chapter-header">
+          <h2 id="systems-title">Three transit design systems, one shared city model.</h2>
+          <p>Keep your routes and stations intact while exploring completely different visual identities—from warm Japanese enamel plates to modernist noir grids and deep navy lightboxes.</p>
+        </div>
+        <div class="systems-grid">
+          <article class="system-card">
+            <div class="system-specimen kanto">
+              <svg viewBox="0 0 360 120" width="100%" aria-hidden="true">
+                <rect width="360" height="120" rx="8" fill="#F8F8F5" />
+                <rect y="108" width="360" height="12" fill="#0077C8" />
+                <rect x="20" y="22" width="38" height="38" rx="8" fill="#0077C8" />
+                <text x="39" y="47" text-anchor="middle" fill="#FFFFFF" font-size="16" font-weight="750">08</text>
+                <text x="72" y="45" fill="#1A1D21" font-size="22" font-weight="750">镜湾公园</text>
+                <text x="72" y="64" fill="#5D646E" font-size="11.5" font-weight="550">Mirror Bay Park</text>
+                <rect x="242" y="72" width="98" height="24" rx="5" fill="#F2C94C" />
+                <text x="291" y="88" text-anchor="middle" fill="#1A1D21" font-size="10.5" font-weight="700">Exit A · 出口 A</text>
+              </svg>
+            </div>
+            <div>
+              <h3>Kanto Enamel</h3>
+              <p>Japanese metro-inspired clarity featuring warm enamel surfaces, blue/yellow zoning, and compact bilingual typesetting.</p>
+            </div>
+            <ul class="trait-list">
+              <li>Warm Enamel</li>
+              <li>Blue/Yellow Coding</li>
+              <li>Rounded Numbering</li>
+              <li>Bottom Line Band</li>
+            </ul>
+          </article>
+
+          <article class="system-card">
+            <div class="system-specimen noir">
+              <svg viewBox="0 0 360 120" width="100%" aria-hidden="true">
+                <rect width="360" height="120" rx="8" fill="#141517" />
+                <rect y="0" width="360" height="10" fill="#E03C31" />
+                <circle cx="38" cy="52" r="19" fill="#E03C31" />
+                <text x="38" y="58" text-anchor="middle" fill="#FFFFFF" font-size="17" font-weight="750">2</text>
+                <text x="70" y="52" fill="#FFFFFF" font-size="22" font-weight="750">东岸码头</text>
+                <text x="70" y="71" fill="#A8ACB2" font-size="11.5" font-weight="550">Eastbank Pier</text>
+                <path d="M312 52 L334 52 M324 42 L334 52 L324 62" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+              </svg>
+            </div>
+            <div>
+              <h3>Noir Grid</h3>
+              <p>Modernist wayfinding discipline built on matte noir plates, strict left-aligned hierarchy, circular bullets, and 45° arrows.</p>
+            </div>
+            <ul class="trait-list">
+              <li>Matte Noir Grid</li>
+              <li>Left-Aligned Type</li>
+              <li>Circular Bullets</li>
+              <li>45° Arrows</li>
+            </ul>
+          </article>
+
+          <article class="system-card">
+            <div class="system-specimen harbour">
+              <svg viewBox="0 0 360 120" width="100%" aria-hidden="true">
+                <rect width="360" height="120" rx="8" fill="#0F2442" />
+                <rect y="0" width="360" height="10" fill="#009A44" />
+                <text x="180" y="54" text-anchor="middle" fill="#FFFFFF" font-size="22" font-weight="750">云栈中庭</text>
+                <text x="180" y="73" text-anchor="middle" fill="#B8CBE2" font-size="11.5" font-weight="550">Cloudwalk Atrium</text>
+                <rect x="22" y="82" width="60" height="22" rx="11" fill="#009A44" />
+                <text x="52" y="97" text-anchor="middle" fill="#FFFFFF" font-size="10.5" font-weight="700">Jade Loop</text>
+                <rect x="284" y="82" width="54" height="22" rx="5" fill="#F2C94C" />
+                <text x="311" y="97" text-anchor="middle" fill="#0F2442" font-size="10.5" font-weight="750">Exit C</text>
+              </svg>
+            </div>
+            <div>
+              <h3>Harbour Navy</h3>
+              <p>Bilingual lightbox heritage with deep navy plates, symmetric three-column platform fascias, capsules, and yellow exit blocks.</p>
+            </div>
+            <ul class="trait-list">
+              <li>Deep Navy Box</li>
+              <li>3-Column Platform</li>
+              <li>Capsule Badges</li>
+              <li>Yellow Exit Block</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="chapter" id="workflow" aria-labelledby="workflow-title">
+      <div class="stage">
+        <div class="chapter-header">
+          <h2 id="workflow-title">Block-based composition backed by wayfinding engineering.</h2>
+          <p>Studio and Cities share the same local SwiftData store—fast enough for spontaneous sign sketching, structured enough for an entire transit network.</p>
+        </div>
+        <div class="workflow-grid">
+          <div class="workflow-panel">
+            <div>
+              <h3>Three-level scope inheritance</h3>
+              <p>Keep layout standards separate from station names. Refine a rule once at the city or line level, then customize individual interchange stations whenever a concourse needs special treatment.</p>
+            </div>
+            <div class="scope-diagram" aria-label="Three-level inheritance hierarchy">
+              <div class="scope-node">
+                <strong>City Standard</strong>
+                <span>Global palette, typography, badge geometry, and arrow style</span>
+              </div>
+              <div class="scope-node">
+                <strong>Line Standard</strong>
+                <span>Route-specific band placement, transfers, and fascia rules</span>
+              </div>
+              <div class="scope-node">
+                <strong>Station Custom</strong>
+                <span>Tailored exits, zone order, and spacing for major hubs</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="workflow-stack">
+            <div class="workflow-panel">
+              <div>
+                <h3>WYSIWYG visual block library</h3>
+                <p>Tap or drag rendered visual tiles directly into highlighted sign zones. A resizable native iOS sheet and floating canvas controls keep your sign unobstructed as you edit.</p>
+              </div>
+            </div>
+            <div class="workflow-panel">
+              <div>
+                <h3>Blueprint mode &amp; legibility checks</h3>
+                <p>Inspect grids, safe margins, and real transit legibility metrics right on the canvas before exporting.</p>
+              </div>
+              <div class="spec-row">
+                <div class="spec-box">
+                  <span class="spec-value">WCAG 2.2</span>
+                  <span class="spec-desc">Primary ink contrast ratio against plate surface</span>
+                </div>
+                <div class="spec-box">
+                  <span class="spec-value">1 : 100</span>
+                  <span class="spec-desc">Estimated viewing distance from cap height</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="chapter-dark" id="export" aria-labelledby="export-title">
+      <div class="stage">
+        <div class="chapter-header">
+          <h2 id="export-title">Review in the dark lightbox gallery, then export for print.</h2>
+          <p>Inspect system-wide cohesion in System Showcase—Bento Collage, Full-System Wall, or Dark Lightbox Gallery—and export production files straight from your iPhone.</p>
+        </div>
+        <div class="showcase-grid">
+          <div class="lightbox-wall">
+            <div class="wall-caption">
+              <span>System Showcase · Dark Lightbox Gallery</span>
+              <span class="mono">BENTO / WALL / LIGHTBOX</span>
+            </div>
+            <svg viewBox="0 0 640 300" width="100%" role="img" aria-label="Dark lightbox gallery preview showing overhead, platform, and exit signs">
+              <rect width="640" height="300" rx="12" fill="#121417" />
+              <rect x="24" y="24" width="592" height="74" rx="8" fill="#1B1E23" stroke="rgba(255,255,255,0.12)" />
+              <rect x="24" y="24" width="592" height="8" rx="4" fill="#0077C8" />
+              <circle cx="62" cy="64" r="16" fill="#0077C8" />
+              <text x="62" y="70" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="750">1</text>
+              <text x="90" y="61" fill="#FFFFFF" font-size="19" font-weight="700">往 东岸码头</text>
+              <text x="90" y="79" fill="#9AA1AC" font-size="11">To Eastbank Pier</text>
+              <rect x="442" y="44" width="154" height="36" rx="6" fill="#F2C94C" />
+              <text x="519" y="61" text-anchor="middle" fill="#161719" font-size="13" font-weight="750">Exit A · 出口 A</text>
+              <text x="519" y="74" text-anchor="middle" fill="#161719" font-size="9.5" font-weight="600">Waterfront Promenade</text>
+
+              <rect x="24" y="116" width="380" height="160" rx="8" fill="#0F2442" stroke="rgba(255,255,255,0.12)" />
+              <rect x="24" y="116" width="380" height="10" rx="4" fill="#6F43A6" />
+              <text x="214" y="182" text-anchor="middle" fill="#FFFFFF" font-size="30" font-weight="750">云栈中庭</text>
+              <text x="214" y="206" text-anchor="middle" fill="#B8CBE2" font-size="14" font-weight="550">Cloudwalk Atrium</text>
+              <line x1="46" y1="228" x2="382" y2="228" stroke="rgba(255,255,255,0.18)" />
+              <text x="46" y="252" fill="#FFFFFF" font-size="13" font-weight="600">← Star Terrace</text>
+              <text x="382" y="252" text-anchor="end" fill="#FFFFFF" font-size="13" font-weight="600">Windtower Square →</text>
+
+              <rect x="420" y="116" width="196" height="160" rx="8" fill="#F8F8F5" />
+              <rect x="436" y="132" width="44" height="44" rx="8" fill="#F2C94C" />
+              <text x="458" y="162" text-anchor="middle" fill="#161719" font-size="24" font-weight="800">B</text>
+              <text x="492" y="151" fill="#161719" font-size="15.5" font-weight="750">港口美术馆</text>
+              <text x="492" y="168" fill="#5D646E" font-size="10.5">Harbour Museum</text>
+              <line x1="436" y1="194" x2="600" y2="194" stroke="rgba(22,23,25,0.12)" />
+              <circle cx="448" cy="222" r="9" fill="#0077C8" />
+              <circle cx="474" cy="222" r="9" fill="#E03C31" />
+              <circle cx="500" cy="222" r="9" fill="#009A44" />
+              <circle cx="526" cy="222" r="9" fill="#6F43A6" />
+              <circle cx="552" cy="222" r="9" fill="#F2B705" />
+              <text x="436" y="256" fill="#5D646E" font-size="10.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">VI MANUAL · AUTO PAGINATED</text>
+            </svg>
+          </div>
+
+          <div class="export-list">
+            <article class="export-item">
+              <div class="export-head">
+                <h3>Millimetre-accurate SVG</h3>
+                <span class="export-tag">VECTOR</span>
+              </div>
+              <p>Exports real millimetre dimensions with editable text nodes ready for Illustrator, Figma, or physical print production.</p>
+            </article>
+            <article class="export-item">
+              <div class="export-head">
+                <h3>Multi-page PDF VI manual</h3>
+                <span class="export-tag">VI PDF</span>
+              </div>
+              <p>Automatically expands pages as your sign and color inventory grows, compiling your city's complete identity manual into one PDF.</p>
+            </article>
+            <article class="export-item">
+              <div class="export-head">
+                <h3>3× PNG &amp; local font library</h3>
+                <span class="export-tag">3× PNG</span>
+              </div>
+              <p>Import your own TTF/OTF fonts locally and export crisp 3× PNG artwork for portfolios, worldbuilding wikis, and social posts.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing" aria-labelledby="closing-title">
+      <div class="stage closing-inner">
+        <img class="hero-icon" src="../assets/app-icon.png" width="84" height="84" alt="">
+        <h2 id="closing-title">Light up your city's first station sign.</h2>
+        <p>Coming soon on the App Store · Requires iOS 17 or newer</p>
+        <div class="closing-actions">
+          <a class="button" href="./support/">Read the Support Guide</a>
+          <a class="button secondary" href="./contact/">Contact Developer</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="transit-bar" aria-hidden="true">
+      <span style="background:#0077c8"></span>
+      <span style="background:#e03c31"></span>
+      <span style="background:#009a44"></span>
+      <span style="background:#6f43a6"></span>
+      <span style="background:#f2b705"></span>
+    </div>
+    <div class="stage footer-layout">
+      <span class="footer-brand">MetroSign Lab</span>
+      <nav aria-label="Footer navigation">
+        <a href="./" aria-current="page">Home</a>
+        <a href="./privacy/">Privacy</a>
+        <a href="./support/">Support</a>
+        <a href="./contact/">Contact</a>
+      </nav>
+      <small class="footer-meta">Native iOS · SwiftUI &amp; SwiftData</small>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="MetroSign Lab 是一款原生 iOS 轨道交通双语导视设计工作台，内置三大导视体系，支持积木编排、蓝图校核与印刷级矢量导出。">
+  <title>MetroSign Lab · 轨道交通双语导视工作台</title>
+  <link rel="alternate" hreflang="zh-Hans" href="./">
+  <link rel="alternate" hreflang="en" href="./en/">
+  <link rel="icon" href="./assets/app-icon.png">
+  <link rel="stylesheet" href="./assets/styles.css?v=1">
+  <script defer src="./assets/sign-preview.js?v=1"></script>
+</head>
+<body class="home-page">
+  <a class="skip" href="#content">跳到正文</a>
+  <header class="site-header">
+    <div class="stage header-layout">
+      <a class="brand" href="./"><img src="./assets/app-icon.png" width="32" height="32" alt="">MetroSign Lab</a>
+      <nav aria-label="主导航">
+        <a href="./" aria-current="page">首页</a>
+        <a href="./privacy/">隐私政策</a>
+        <a href="./support/">帮助与支持</a>
+        <a href="./contact/">联系我们</a>
+      </nav>
+      <a class="language" href="./en/" lang="en" hreflang="en">English</a>
+    </div>
+  </header>
+
+  <main id="content" tabindex="-1">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="stage hero-grid">
+        <div class="hero-top">
+          <div>
+            <div class="hero-identity">
+              <img class="hero-icon" src="./assets/app-icon.png" width="72" height="72" alt="MetroSign Lab App 图标">
+              <div class="hero-wordmark">
+                <h1 id="hero-title">MetroSign Lab</h1>
+                <p class="hero-tagline">为你的虚构城市，设计一整套双语轨交导视系统</p>
+              </div>
+            </div>
+            <p class="hero-lead">面向 iOS 17+ 打造的原生 SwiftUI 导视工作台。统一管理城市品牌体系、线路与站点，在手机上实时编排灯箱站牌，并导出毫米级矢量文件与 VI 手册。</p>
+          </div>
+          <div class="hero-actions">
+            <span class="status-pill"><span class="status-dot" aria-hidden="true"></span>即将在 App Store 上架</span>
+            <a class="button" href="#systems">探索导视体系</a>
+          </div>
+        </div>
+
+        <div class="workbench-stage" data-sign-workbench>
+          <div class="workbench-controls">
+            <div class="control-group" role="group" aria-label="切换内置导视体系">
+              <button type="button" class="seg-btn" data-set-system="kanto" aria-pressed="true">
+                <span class="swatch-dot kanto" aria-hidden="true"></span>关东珐琅
+              </button>
+              <button type="button" class="seg-btn" data-set-system="noir" aria-pressed="false">
+                <span class="swatch-dot noir" aria-hidden="true"></span>海湾网格
+              </button>
+              <button type="button" class="seg-btn" data-set-system="harbour" aria-pressed="false">
+                <span class="swatch-dot harbour" aria-hidden="true"></span>维港藏蓝
+              </button>
+            </div>
+            <div class="control-group" role="group" aria-label="切换视图模式">
+              <button type="button" class="seg-btn" data-set-mode="lightbox" aria-pressed="true">灯箱预览</button>
+              <button type="button" class="seg-btn" data-set-mode="blueprint" aria-pressed="false">蓝图校核</button>
+            </div>
+          </div>
+
+          <div class="sign-viewport" data-viewport data-mode="lightbox">
+            <div class="sign-viewport-meta">
+              <span class="mono">LIVE SIGN SPECIMEN · DEMO DATA</span>
+              <div class="viewport-badges">
+                <span class="metric-chip pass" data-metric-contrast>WCAG 2.2 · 16.8:1 AAA</span>
+                <span class="metric-chip" data-metric-distance>1:100 · 12.0 m</span>
+                <span class="metric-chip" data-metric-size>1800 × 450 mm</span>
+              </div>
+            </div>
+            <div class="sign-mount" data-sign-mount></div>
+          </div>
+
+          <div class="workbench-footer">
+            <div class="station-switcher" role="group" aria-label="切换演示站点">
+              <span class="station-label">实时切换站点：</span>
+              <button type="button" class="station-chip" data-set-station="mirrorBay" aria-pressed="true">08 镜湾公园</button>
+              <button type="button" class="station-chip" data-set-station="tidalBridge" aria-pressed="false">07 潮汐桥</button>
+              <button type="button" class="station-chip" data-set-station="cloudwalk" aria-pressed="false">M2-04 云栈中庭</button>
+            </div>
+            <p class="system-summary" data-system-summary>关东珐琅 · 暖白珐琅底、圆角站号标、底部线路色带与蓝乘黄出分区。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="chapter" id="systems" aria-labelledby="systems-title">
+      <div class="stage">
+        <div class="chapter-header">
+          <h2 id="systems-title">三大导视体系，一套城市数据随时切换。</h2>
+          <p>无需推倒重画。MetroSign Lab 内置三种风格迥异的轨交导视基因，同一条线路、同一座换乘枢纽，一键就能在日系珐琅、现代网格与港式藏蓝灯箱之间无损演进。</p>
+        </div>
+        <div class="systems-grid">
+          <article class="system-card">
+            <div class="system-specimen kanto">
+              <svg viewBox="0 0 360 120" width="100%" aria-hidden="true">
+                <rect width="360" height="120" rx="8" fill="#F8F8F5" />
+                <rect y="108" width="360" height="12" fill="#0077C8" />
+                <rect x="20" y="22" width="38" height="38" rx="8" fill="#0077C8" />
+                <text x="39" y="47" text-anchor="middle" fill="#FFFFFF" font-size="16" font-weight="750">08</text>
+                <text x="72" y="45" fill="#1A1D21" font-size="22" font-weight="750">镜湾公园</text>
+                <text x="72" y="64" fill="#5D646E" font-size="11.5" font-weight="550">Mirror Bay Park</text>
+                <rect x="242" y="72" width="98" height="24" rx="5" fill="#F2C94C" />
+                <text x="291" y="88" text-anchor="middle" fill="#1A1D21" font-size="10.5" font-weight="700">出口 A · Exit A</text>
+              </svg>
+            </div>
+            <div>
+              <h3>关东珐琅 · Kanto Enamel</h3>
+              <p>受日系都市轨交启发，以暖白珐琅板为底，用蓝乘黄出与高密度双语建立清晰阅读秩序。</p>
+            </div>
+            <ul class="trait-list">
+              <li>暖白珐琅底</li>
+              <li>蓝乘黄出分区</li>
+              <li>圆角站号标</li>
+              <li>底部线路色带</li>
+            </ul>
+          </article>
+
+          <article class="system-card">
+            <div class="system-specimen noir">
+              <svg viewBox="0 0 360 120" width="100%" aria-hidden="true">
+                <rect width="360" height="120" rx="8" fill="#141517" />
+                <rect y="0" width="360" height="10" fill="#E03C31" />
+                <circle cx="38" cy="52" r="19" fill="#E03C31" />
+                <text x="38" y="58" text-anchor="middle" fill="#FFFFFF" font-size="17" font-weight="750">2</text>
+                <text x="70" y="52" fill="#FFFFFF" font-size="22" font-weight="750">东岸码头</text>
+                <text x="70" y="71" fill="#A8ACB2" font-size="11.5" font-weight="550">Eastbank Pier</text>
+                <path d="M312 52 L334 52 M324 42 L334 52 L324 62" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+              </svg>
+            </div>
+            <div>
+              <h3>海湾网格 · Noir Grid</h3>
+              <p>致敬经典现代主义网格，极黑哑光铝板搭配严格左对齐排版、纯圆线路弹标与 45° 几何箭头。</p>
+            </div>
+            <ul class="trait-list">
+              <li>极黑铝板网格</li>
+              <li>经典左对齐</li>
+              <li>纯圆线路弹标</li>
+              <li>45° 几何箭头</li>
+            </ul>
+          </article>
+
+          <article class="system-card">
+            <div class="system-specimen harbour">
+              <svg viewBox="0 0 360 120" width="100%" aria-hidden="true">
+                <rect width="360" height="120" rx="8" fill="#0F2442" />
+                <rect y="0" width="360" height="10" fill="#009A44" />
+                <text x="180" y="54" text-anchor="middle" fill="#FFFFFF" font-size="22" font-weight="750">云栈中庭</text>
+                <text x="180" y="73" text-anchor="middle" fill="#B8CBE2" font-size="11.5" font-weight="550">Cloudwalk Atrium</text>
+                <rect x="22" y="82" width="54" height="22" rx="11" fill="#009A44" />
+                <text x="49" y="97" text-anchor="middle" fill="#FFFFFF" font-size="10.5" font-weight="700">翡翠环线</text>
+                <rect x="284" y="82" width="54" height="22" rx="5" fill="#F2C94C" />
+                <text x="311" y="97" text-anchor="middle" fill="#0F2442" font-size="10.5" font-weight="750">出口 C</text>
+              </svg>
+            </div>
+            <div>
+              <h3>维港藏蓝 · Harbour Navy</h3>
+              <p>深海藏蓝灯箱配三栏对称站台排版，胶囊线路徽章与明黄出口块在暗光环境下依然醒目。</p>
+            </div>
+            <ul class="trait-list">
+              <li>深海藏蓝灯箱</li>
+              <li>三栏对称站台</li>
+              <li>胶囊路线徽章</li>
+              <li>明黄出口标</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="chapter" id="workflow" aria-labelledby="workflow-title">
+      <div class="stage">
+        <div class="chapter-header">
+          <h2 id="workflow-title">像搭积木一样排版，按工程标准校核。</h2>
+          <p>工作台（Studio）与城市档案（Cities）共享同一份本地 SwiftData 模型，兼顾灵感爆发时的随手创作与整网规范的严谨一致。</p>
+        </div>
+        <div class="workflow-grid">
+          <div class="workflow-panel">
+            <div>
+              <h3>三级作用域继承，一改全网生效</h3>
+              <p>标牌模板与站点数据解耦。在城市层统一规范后，线路与单站自动继承；需要为换乘大站做特别布局时，随时切入单站定制而不影响其他站点。</p>
+            </div>
+            <div class="scope-diagram" aria-label="三级继承结构">
+              <div class="scope-node">
+                <strong>城市标准</strong>
+                <span>全局字距、底板色、箭头形态与徽章几何</span>
+              </div>
+              <div class="scope-node">
+                <strong>线路标准</strong>
+                <span>按线路覆写色带位置、方向与换乘编排</span>
+              </div>
+              <div class="scope-node">
+                <strong>站点定制</strong>
+                <span>针对枢纽站微调出口、区域分区与留白</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="workflow-stack">
+            <div class="workflow-panel">
+              <div>
+                <h3>所见即所得积木块编排</h3>
+                <p>用可视化的积木图块代替抽象表单。点按或拖拽插入站名、箭头、换乘标、出口块与弹性留白，原生底部面板与浮动工具条不遮挡画布。</p>
+              </div>
+            </div>
+            <div class="workflow-panel">
+              <div>
+                <h3>蓝图模式与真实可读性指标</h3>
+                <p>一键切入蓝图视图检查网格、安全边距与可读性，让虚构城市的标牌也经得起现实交通工程推敲。</p>
+              </div>
+              <div class="spec-row">
+                <div class="spec-box">
+                  <span class="spec-value">WCAG 2.2</span>
+                  <span class="spec-desc">实时计算主墨色与底板对比度</span>
+                </div>
+                <div class="spec-box">
+                  <span class="spec-value">1 : 100</span>
+                  <span class="spec-desc">按字高估算站厅有效辨识视距</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="chapter-dark" id="export" aria-labelledby="export-title">
+      <div class="stage">
+        <div class="chapter-header">
+          <h2 id="export-title">放进灯箱画廊欣赏，或直接交付印刷与矢量软件。</h2>
+          <p>每一块站牌都不只是屏幕里的预览。你可以在暗色灯箱展示墙中统览整座城市的视觉一致性，也能导出可继续编辑的专业稿件。</p>
+        </div>
+        <div class="showcase-grid">
+          <div class="lightbox-wall">
+            <div class="wall-caption">
+              <span>System Showcase · 暗夜灯箱展示墙示意</span>
+              <span class="mono">BENTO / WALL / LIGHTBOX</span>
+            </div>
+            <svg viewBox="0 0 640 300" width="100%" role="img" aria-label="多牌型暗色灯箱展示墙示意：站台牌、吊牌与出口牌">
+              <rect width="640" height="300" rx="12" fill="#121417" />
+              <!-- Overhead sign -->
+              <rect x="24" y="24" width="592" height="74" rx="8" fill="#1B1E23" stroke="rgba(255,255,255,0.12)" />
+              <rect x="24" y="24" width="592" height="8" rx="4" fill="#0077C8" />
+              <circle cx="62" cy="64" r="16" fill="#0077C8" />
+              <text x="62" y="70" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="750">1</text>
+              <text x="90" y="61" fill="#FFFFFF" font-size="19" font-weight="700">往 东岸码头</text>
+              <text x="90" y="79" fill="#9AA1AC" font-size="11">To Eastbank Pier</text>
+              <rect x="442" y="44" width="154" height="36" rx="6" fill="#F2C94C" />
+              <text x="519" y="61" text-anchor="middle" fill="#161719" font-size="13" font-weight="750">出口 A · 滨海步廊</text>
+              <text x="519" y="74" text-anchor="middle" fill="#161719" font-size="9.5" font-weight="600">Exit A · Waterfront</text>
+
+              <!-- Platform sign -->
+              <rect x="24" y="116" width="380" height="160" rx="8" fill="#0F2442" stroke="rgba(255,255,255,0.12)" />
+              <rect x="24" y="116" width="380" height="10" rx="4" fill="#6F43A6" />
+              <text x="214" y="182" text-anchor="middle" fill="#FFFFFF" font-size="30" font-weight="750">云栈中庭</text>
+              <text x="214" y="206" text-anchor="middle" fill="#B8CBE2" font-size="14" font-weight="550">Cloudwalk Atrium</text>
+              <line x1="46" y1="228" x2="382" y2="228" stroke="rgba(255,255,255,0.18)" />
+              <text x="46" y="252" fill="#FFFFFF" font-size="13" font-weight="600">← 星台 Star Terrace</text>
+              <text x="382" y="252" text-anchor="end" fill="#FFFFFF" font-size="13" font-weight="600">风塔广场 Windtower →</text>
+
+              <!-- Exit & palette card -->
+              <rect x="420" y="116" width="196" height="160" rx="8" fill="#F8F8F5" />
+              <rect x="436" y="132" width="44" height="44" rx="8" fill="#F2C94C" />
+              <text x="458" y="162" text-anchor="middle" fill="#161719" font-size="24" font-weight="800">B</text>
+              <text x="492" y="151" fill="#161719" font-size="16" font-weight="750">港口美术馆</text>
+              <text x="492" y="168" fill="#5D646E" font-size="10.5">Harbour Museum</text>
+              <line x1="436" y1="194" x2="600" y2="194" stroke="rgba(22,23,25,0.12)" />
+              <circle cx="448" cy="222" r="9" fill="#0077C8" />
+              <circle cx="474" cy="222" r="9" fill="#E03C31" />
+              <circle cx="500" cy="222" r="9" fill="#009A44" />
+              <circle cx="526" cy="222" r="9" fill="#6F43A6" />
+              <circle cx="552" cy="222" r="9" fill="#F2B705" />
+              <text x="436" y="256" fill="#5D646E" font-size="10.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">VI MANUAL · AUTO PAGINATED</text>
+            </svg>
+          </div>
+
+          <div class="export-list">
+            <article class="export-item">
+              <div class="export-head">
+                <h3>毫米级可编辑 SVG</h3>
+                <span class="export-tag">VECTOR</span>
+              </div>
+              <p>使用真实毫米坐标与可编辑文本节点导出，导入 Illustrator、Figma 或 Affinity 即可继续精修或制作实物标牌。</p>
+            </article>
+            <article class="export-item">
+              <div class="export-head">
+                <h3>多页 PDF 品牌手册</h3>
+                <span class="export-tag">VI PDF</span>
+              </div>
+              <p>随项目标牌与色卡清单自动增页，将整套城市视觉规范整理为可打印、可分享的完整 PDF 手册。</p>
+            </article>
+            <article class="export-item">
+              <div class="export-head">
+                <h3>3× 高清 PNG 与自定义字体</h3>
+                <span class="export-tag">3× PNG</span>
+              </div>
+              <p>支持导入本地字体文件打造专属城市字形，一键输出适合社交媒体与作品集展示的 3× 高清图。</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing" aria-labelledby="closing-title">
+      <div class="stage closing-inner">
+        <img class="hero-icon" src="./assets/app-icon.png" width="84" height="84" alt="">
+        <h2 id="closing-title">为你的城市，点亮第一块站牌。</h2>
+        <p>即将在 App Store 上架 · 支持 iOS 17 及以上系统</p>
+        <div class="closing-actions">
+          <a class="button" href="./support/">查看使用指南</a>
+          <a class="button secondary" href="./contact/">联系开发者</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="transit-bar" aria-hidden="true">
+      <span style="background:#0077c8"></span>
+      <span style="background:#e03c31"></span>
+      <span style="background:#009a44"></span>
+      <span style="background:#6f43a6"></span>
+      <span style="background:#f2b705"></span>
+    </div>
+    <div class="stage footer-layout">
+      <span class="footer-brand">MetroSign Lab</span>
+      <nav aria-label="页脚导航">
+        <a href="./" aria-current="page">首页</a>
+        <a href="./privacy/">隐私政策</a>
+        <a href="./support/">帮助与支持</a>
+        <a href="./contact/">联系我们</a>
+      </nav>
+      <small class="footer-meta">Native iOS · SwiftUI &amp; SwiftData</small>
+    </div>
+  </footer>
+</body>
+</html>
